@@ -1,10 +1,11 @@
 ---
 title: "About"
 permalink: /about/
+description: "I'm Angelo Luciani, a technology community and developer relations professional focused on agentic AI."
 ---
 
-> **Placeholder — Angelo, replace this page before you treat the site as yours.** Everything under this note is starter text so the layout has something to render. It is not your bio. Edit `_pages/about.md`.
+I'm Angelo Luciani, a technology community and developer relations professional focused on agentic AI. I'm most interested in how agents actually get built and put to work: workflows and orchestration, tools and protocols like MCP, context management, and evaluation. I learn by building, and I'm always experimenting with practical ways to bring AI into everyday work, from automating my own reading workflow with n8n to rethinking how community programs run.
 
-Angelo Luciani works in developer relations and community-led growth, with a focus on agentic AI. That sentence only restates the brief for this site. Replace it with the bio you actually want readers to see.
+By day, I work on community and advocacy at Nutanix, where I help run the Nutanix Technology Champions (NTC) program, Nutanix User Groups (NUGs), and the [next.nutanix.com](https://next.nutanix.com) community. That means planning events like NTC Tech Connect, gathering feedback to shape where the program goes next, and helping local user groups thrive through champion-led groups backed by small steering committees.
 
-Posts that live today at [virtuwise.com](https://virtuwise.com/) are not here yet. The README has a short checklist for moving them over without giving up the old URLs.
+I also care about clear technical communication. I write release-note summaries, community content, and posts that explain what changed, why it matters, and what readers need to do, without the hype. This blog is where I share what I'm learning about agentic AI, enterprise AI adoption, open source, and the communities that help people put these technologies to work.
