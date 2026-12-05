@@ -61,14 +61,12 @@ First paragraph. If you leave `description` blank, this is shortened onto the ho
 
 You do not need to set `layout`. Posts use `post`. Other pages use `page`. The theme does not render hero images. A Markdown image in the body is still shown at the column width. Put files in `assets/` when a post needs one.
 
-`_posts/2026-12-05-welcome.md` is a working example. Delete it when you no longer need it.
-
 ## URLs, and keeping old ones
 
-Permalinks are `/:title/`. `:title` is the slug in the filename, the part after `YYYY-MM-DD-`. This file is served at `/welcome/`:
+Permalinks are `/:title/`. `:title` is the slug in the filename, the part after `YYYY-MM-DD-`. This file is served at `/the-quiet-catastrophe-ais-compounding-errors-undermining-everything/`:
 
 ```text
-_posts/2026-12-05-welcome.md
+_posts/2026-03-01-the-quiet-catastrophe-ais-compounding-errors-undermining-everything.md
 ```
 
 Dates and categories stay out of the path on purpose. [virtuwise.com](https://virtuwise.com/) publishes each post at `/<slug>/`, and a date or category change should not move a URL that is already in the wild.
@@ -143,7 +141,7 @@ virtuwise.com is a Bear blog. Each post is already at `https://virtuwise.com/<sl
 - [ ] Merge, then spot-check the same paths on `https://vclouder.github.io/<slug>/`.
 - [ ] Only then move DNS for virtuwise.com and update `url`. See [Custom domain later](#custom-domain-later).
 
-Replace the placeholder copy in `_pages/about.md` as part of the same pass. The one-line under the name on the home page is `subtitle` in `_config.yml`.
+The one-line under the name on the home page is `subtitle` in `_config.yml`.
 
 ## Migrating another post from Bear
 
