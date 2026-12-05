@@ -5,7 +5,7 @@ subtitle: "Developer relations, community, and agentic AI."
 # Short line used in the homepage <title>. The longer `description` stays in the meta description.
 tagline: "Developer relations, community, and agentic AI."
 name: "Angelo Luciani"
-description: "Community and developer relations professional focused on agentic AI, enterprise AI adoption, and open source."
+description: "Developer relations and community-led growth professional focused on agentic AI, enterprise AI adoption, and open source."
 url: "https://vclouder.github.io"
 baseurl: ""
 repository: "vclouder/vclouder.github.io"
@@ -21,7 +21,7 @@ permalink: /:title/
 
 author:
   name: "Angelo Luciani"
-  bio: "Community and developer relations professional focused on agentic AI, enterprise AI adoption, and open source."
+  bio: "Developer relations and community-led growth professional focused on agentic AI, enterprise AI adoption, and open source."
   twitter: vClouder
 
 twitter:
